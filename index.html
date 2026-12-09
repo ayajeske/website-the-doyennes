@@ -31,7 +31,7 @@
 
 <main id="main">
 
-<section id="top" aria-roledescription="carousel" aria-label="The Doyennes, nature photographs" style="padding: 8px 16px 0">
+<section id="top" class="sec" aria-roledescription="carousel" aria-label="The Doyennes, nature photographs" style="padding: 8px 16px 176px">
 <div class="hero on-dark" style="position: relative; height: 760px; border-radius: 40px; overflow: hidden; background: #1C2A4A">
 <div class="trk" data-slider="hero" aria-live="off" style="display: flex; height: 100%; transform: translateX(0%)">
 <div role="group" aria-roledescription="slide" aria-label="1 of 4" aria-hidden="false" style="flex: 0 0 100%; height: 100%"><img src="images/hero-bay.jpg" alt="Pink sunset sky over a winding bay between green mountains" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%"></div>
@@ -40,17 +40,14 @@
 <div role="group" aria-roledescription="slide" aria-label="4 of 4" aria-hidden="true" style="flex: 0 0 100%; height: 100%"><img src="images/theme-nature.jpg" alt="Branches of an old tree against the sky" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%"></div>
 </div>
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(28,42,74,0.66) 0%, rgba(28,42,74,0.66) 46%, rgba(28,42,74,0.22) 78%, rgba(28,42,74,0.08) 100%)"></div>
-<div class="hero-copy" style="position: absolute; inset: 0; display: flex; align-items: center; padding: 0 80px 40px; box-sizing: border-box; pointer-events: none">
+<div class="hero-copy" style="position: absolute; inset: 0; display: flex; align-items: center; pointer-events: none">
+<div class="hero-inner" style="width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 32px 40px; box-sizing: border-box">
 <div style="max-width: 640px; pointer-events: auto">
-<h1 style="margin: 0 0 26px; font-weight: 500; font-size: clamp(44px, 5.4vw, 76px); line-height: 1.04; letter-spacing: -0.02em; color: #FFFFFF; text-shadow: 0 2px 20px rgba(10,16,32,0.45)"><span style="display: block; margin-bottom: 12px; font-size: 0.46em; font-style: italic; font-weight: 400; letter-spacing: 0; color: #FBEFEF">The Doyennes:</span>a better world for our children.</h1>
-<p style="margin: 0 0 34px; max-width: 520px; font-size: 21px; line-height: 1.5; color: #FFFFFF; text-shadow: 0 1px 14px rgba(10,16,32,0.5)">A community of women and families united by a shared passion. Proud of today, consciously shaping what we pass on.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 14px">
-<a href="#join" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 999px; font-size: 17px; font-weight: 600; text-decoration: none; background: #7A1F35; color: #FFFFFF">Become one of us</a>
-<a href="#founder" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 999px; font-size: 17px; font-weight: 600; text-decoration: none; border: 2px solid #FFFFFF; color: #FFFFFF; box-sizing: border-box">Meet the founder</a>
+<h1 style="margin: 0; font-weight: 500; font-size: clamp(44px, 5.4vw, 76px); line-height: 1.04; letter-spacing: -0.02em; color: #FFFFFF; text-shadow: 0 2px 20px rgba(10,16,32,0.45)"><span style="display: block; margin-bottom: 12px; font-size: 0.46em; font-style: italic; font-weight: 400; letter-spacing: 0; color: #FBEFEF">The Doyennes:</span>a better world for our children.</h1>
 </div>
 </div>
 </div>
-<div style="position: absolute; left: 0; right: 0; bottom: 28px; padding: 0 32px; display: flex; align-items: center; justify-content: space-between; gap: 16px; box-sizing: border-box">
+<div style="position: absolute; left: 0; right: 0; bottom: 28px"><div class="hero-inner" style="max-width: 1280px; margin: 0 auto; padding: 0 22px 0 22px; display: flex; align-items: center; justify-content: space-between; gap: 16px; box-sizing: border-box">
 <div style="display: flex; align-items: center; gap: 2px">
 <button type="button" data-dot="hero" aria-label="Show slide 1" aria-current="true" style="width: 44px; height: 44px; padding: 0; border: 0; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><span style="display: block; height: 8px; border-radius: 999px; width: 28px; background: #FFFFFF; transition: width .4s ease"></span></button>
 <button type="button" data-dot="hero" aria-label="Show slide 2" aria-current="false" style="width: 44px; height: 44px; padding: 0; border: 0; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><span style="display: block; height: 8px; border-radius: 999px; width: 10px; background: rgba(255,255,255,0.6); transition: width .4s ease"></span></button>
@@ -66,16 +63,8 @@
 </div>
 </div>
 </div>
-</section>
-
-<div class="wrap" style="position: relative; z-index: 5; max-width: 1312px; margin: 0 auto; padding: 0 48px 176px; box-sizing: border-box; display: flex; justify-content: flex-end">
-<nav class="ql-card" aria-label="Quick links" style="width: 100%; max-width: 480px; margin-top: -120px; padding: 18px 32px; background: #FFFFFF; border-radius: 32px; box-shadow: 0 24px 60px rgba(28,42,74,0.12); box-sizing: border-box">
-<a class="ql" href="#who" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; border-bottom: 1px solid #F4DCDD; font-size: 20px; font-weight: 500; color: #1C2A4A; text-decoration: none">Who we are<svg class="qa" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10 H16 M11 5 L16 10 L11 15" fill="none" stroke="#7A1F35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
-<a class="ql" href="#what" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; border-bottom: 1px solid #F4DCDD; font-size: 20px; font-weight: 500; color: #1C2A4A; text-decoration: none">How we give<svg class="qa" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10 H16 M11 5 L16 10 L11 15" fill="none" stroke="#7A1F35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
-<a class="ql" href="#how" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; border-bottom: 1px solid #F4DCDD; font-size: 20px; font-weight: 500; color: #1C2A4A; text-decoration: none">Your first year with us<svg class="qa" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10 H16 M11 5 L16 10 L11 15" fill="none" stroke="#7A1F35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
-<a class="ql" href="#join" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; font-size: 20px; font-weight: 500; color: #7A1F35; text-decoration: none">Request a meeting<svg class="qa" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10 H16 M11 5 L16 10 L11 15" fill="none" stroke="#7A1F35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
-</nav>
 </div>
+</section>
 
 <section id="who" class="wrap sec rise" style="max-width: 1312px; margin: 0 auto; padding: 0 48px 176px; box-sizing: border-box">
 <p style="margin: 0 0 18px; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A1F35">Who we are</p>
@@ -84,7 +73,7 @@
 <div class="hide-s" style="flex: 1 1 360px"></div>
 <div style="flex: 1 1 520px; min-width: 0">
 <p style="margin: 0 0 18px; font-size: 19px">The Doyennes is a community of women and families united by a shared passion: building a better world for our children. We believe in taking pride in today’s achievements while consciously shaping what we pass on to the next generation.</p>
-<p style="margin: 0 0 26px; font-size: 19px">After years of building our families and focussing on our careers, we’ve reached a point where we can look beyond growing our own wealth: what matters to society, and what do we want to leave behind for future generations?</p>
+<p style="margin: 0 0 26px; font-size: 19px">After years of building our families and focussing on our careers, we’ve reached a point where we can look beyond growing our own wealth: what matters to society, and what do we want to leave behind for future generations? The Doyennes are ladies of legacy.</p>
 <a href="#why" style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-size: 17px; font-weight: 600; text-decoration: none">Why we give<svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10 H16 M11 5 L16 10 L11 15" fill="none" stroke="#7A1F35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
 </div>
 </div>
@@ -98,36 +87,63 @@
 <p style="margin: 0 0 18px; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A1F35">Our mission</p>
 <h2 id="mission-h" style="margin: 0; font-weight: 500; font-size: clamp(36px, 3.8vw, 54px); line-height: 1.06; letter-spacing: -0.01em">Three themes, one mission.</h2>
 </div>
-<p style="margin: 0; max-width: 420px; font-size: 18px; color: #46506C">We achieve this mission by supporting organisations via impact investing, venture philanthropy and traditional philanthropy.</p>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 24px">
-<div class="rise" style="padding: 16px 16px 32px; background: #FFFFFF; border-radius: 32px">
-<div style="height: 300px; border-radius: 180px 180px 20px 20px; overflow: hidden; background: #E9BCC0"><img class="pxi" src="images/theme-nature.jpg" alt="" style="display: block; width: 100%; height: 120%; margin-top: -10%; object-fit: cover; object-position: 50% 30%"></div>
-<p style="margin: 26px 16px 6px; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A1F35">Theme 1</p>
-<h3 style="margin: 0 16px; font-size: 26px; font-weight: 500; line-height: 1.18">Nature, Environment and Climate</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; align-items: start">
+<article class="rise" style="background: #FFFCFB; border-radius: 32px; overflow: hidden; box-shadow: 0 1px 0 rgba(122,31,53,0.06)">
+<div style="height: 240px; overflow: hidden; background: #E9BCC0"><img class="pxi" src="images/theme-nature.jpg" alt="" style="display: block; width: 100%; height: 120%; margin-top: -10%; object-fit: cover; object-position: 50% 35%"></div>
+<div style="padding: 28px 32px 12px">
+<div style="display: flex; align-items: flex-start; gap: 20px">
+<div aria-hidden="true" style="flex: none; width: 52px; height: 52px; border-radius: 50%; background: #E9BCC0; color: #7A1F35; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 600">1</div>
+<h3 style="margin: 6px 0 0; font-size: 25px; font-weight: 500; line-height: 1.2; color: #1C2A4A"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Theme 1: </span>Nature &amp; Energy</h3>
 </div>
-<div class="rise" style="padding: 16px 16px 32px; background: #E9BCC0; border-radius: 32px">
-<div style="height: 300px; border-radius: 180px 180px 20px 20px; overflow: hidden; background: #D4A5A8"><img class="pxi" src="images/theme-health.jpg" alt="" style="display: block; width: 100%; height: 120%; margin-top: -10%; object-fit: cover; object-position: 50% 45%"></div>
-<p style="margin: 26px 16px 6px; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A1F35">Theme 2</p>
-<h3 style="margin: 0 16px; font-size: 26px; font-weight: 500; line-height: 1.18">Health, Food System Transition and Animal Welfare</h3>
+<details class="acc" style="margin-top: 18px; border-top: 1.5px solid #F4DCDD">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 58px; cursor: pointer; font-size: 15px; font-weight: 600; color: #7A1F35"><span><span class="lbl-closed">Read more</span><span class="lbl-open">Show less</span></span><span class="plus" aria-hidden="true" style="flex: none; width: 38px; height: 38px; border-radius: 50%; background: #7A1F35; display: inline-flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 20 20"><path d="M10 3 V17 M3 10 H17" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"></path></svg></span></summary>
+<div style="padding: 2px 0 12px; font-size: 16px; color: #1C2A4A">
+<p style="margin: 0 0 6px; font-size: 17px; font-style: italic; line-height: 1.4; color: #7A1F35">Protecting the planet our children will inherit</p><p style="margin: 0 0 14px; font-size: 16px; line-height: 1.6">Clean air, clean water and healthy soil are the foundation of life, and they are key to the wellbeing of future generations. We want our children and grandchildren to grow up in a world where they can still breathe freely, drink safely and enjoy the richness of nature: ancient forests, flowering meadows, coral reefs and the extraordinary variety of animals that live there.</p><p style="margin: 0 0 14px; font-size: 16px; line-height: 1.6">Protecting nature is one of the most effective ways to safeguard that world. Healthy forests, peatlands, wetlands and oceans regulate our climate, purify our air and water, and are home to most of the world’s biodiversity. Keeping these ecosystems intact costs far less than trying to restore them once they are lost. That is why we believe prevention is key: stopping harmful emissions and pollution at the source, before the damage is done.</p><p style="margin: 0 0 14px; font-size: 16px; line-height: 1.6">We also want to change the packaging industry. Every year, vast amounts of plastic end up in our seas and soil, where they break down into microplastics. These tiny particles find their way into our water and our food, and research increasingly links them to risks for human health. By supporting smarter, plastic-free alternatives, we help keep our oceans, our land and our bodies clean, and prevent disease for generations to come.</p>
 </div>
-<div class="rise on-dark" style="padding: 16px 16px 32px; background: #1C2A4A; border-radius: 32px">
-<div style="height: 300px; border-radius: 180px 180px 20px 20px; overflow: hidden; background: #46506C"><img class="pxi" src="images/theme-education.jpg" alt="" style="display: block; width: 100%; height: 120%; margin-top: -10%; object-fit: cover; object-position: 45% 62%"></div>
-<p style="margin: 26px 16px 6px; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #E9BCC0">Theme 3</p>
-<h3 style="margin: 0 16px; font-size: 26px; font-weight: 500; line-height: 1.18; color: #FBEFEF">Education and Women’s Empowerment</h3>
+</details>
 </div>
+</article>
+<article class="rise" style="background: #FFFCFB; border-radius: 32px; overflow: hidden; box-shadow: 0 1px 0 rgba(122,31,53,0.06)">
+<div style="height: 240px; overflow: hidden; background: #E9BCC0"><img class="pxi" src="images/theme-health.jpg" alt="" style="display: block; width: 100%; height: 120%; margin-top: -10%; object-fit: cover; object-position: 50% 40%"></div>
+<div style="padding: 28px 32px 12px">
+<div style="display: flex; align-items: flex-start; gap: 20px">
+<div aria-hidden="true" style="flex: none; width: 52px; height: 52px; border-radius: 50%; background: #E9BCC0; color: #7A1F35; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 600">2</div>
+<h3 style="margin: 6px 0 0; font-size: 25px; font-weight: 500; line-height: 1.2; color: #1C2A4A"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Theme 2: </span>Food &amp; Health</h3>
+</div>
+<details class="acc" style="margin-top: 18px; border-top: 1.5px solid #F4DCDD">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 58px; cursor: pointer; font-size: 15px; font-weight: 600; color: #7A1F35"><span><span class="lbl-closed">Read more</span><span class="lbl-open">Show less</span></span><span class="plus" aria-hidden="true" style="flex: none; width: 38px; height: 38px; border-radius: 50%; background: #7A1F35; display: inline-flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 20 20"><path d="M10 3 V17 M3 10 H17" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"></path></svg></span></summary>
+<div style="padding: 2px 0 12px; font-size: 16px; color: #1C2A4A">
+<p style="margin: 0 0 6px; font-size: 17px; font-style: italic; line-height: 1.4; color: #7A1F35">A food system that is good for people, animals and the planet</p><p style="margin: 0 0 14px; font-size: 16px; line-height: 1.6">What we eat shapes the world around us. Livestock farming is one of the main drivers of deforestation, as forests are cleared for grazing land and animal feed. It also causes suffering to billions of animals every year.</p><p style="margin: 0 0 14px; font-size: 16px; line-height: 1.6">It is also a highly inefficient way to feed the world. More than a third of all the calories grown on the world’s croplands are fed to animals, yet only around one in eight of those calories returns to us as meat, dairy or eggs.<sup><a href="https://doi.org/10.1088/1748-9326/8/3/034015" aria-label="Source 1: Cassidy et al., 2013" style="display: inline-block; padding: 0 3px; font-size: 12px; font-weight: 600; color: #7A1F35; text-decoration: none">1</a></sup> Research shows that if more of these crops went directly to people, existing farmland could in principle feed billions more. The protein transition, the shift from animal to plant-based protein, can therefore help tackle world hunger without clearing a single extra hectare of forest.</p><p style="margin: 0 0 14px; font-size: 16px; line-height: 1.6">It benefits our own health too. A more plant-based diet lowers the risk of many chronic diseases, and with that the pressure on our healthcare systems and the cost of care.</p><p style="margin: 0 0 14px; font-size: 16px; line-height: 1.6">The coming decades are decisive. In emerging economies such as Brazil, India and much of Southeast Asia, populations are growing and incomes are rising. Demand for meat is expected to rise sharply,<sup><a href="https://www.oecd.org/en/publications/oecd-fao-agricultural-outlook-2025-2034_601276cd-en.html" aria-label="Source 2: OECD/FAO Agricultural Outlook 2025–2034" style="display: inline-block; padding: 0 3px; font-size: 12px; font-weight: 600; color: #7A1F35; text-decoration: none">2</a></sup> just like demand for air travel and consumer goods. How these countries choose to feed their people will shape the future of our planet. That is why we believe supporting a future-proof food system in these regions is so important.</p><p style="margin: 0 0 14px; font-size: 16px; line-height: 1.6">We support organisations that make plant-based food more accessible, improve the lives of farmed animals and help transform the food system as a whole, at home and around the world.</p><ol style="margin: 4px 0 6px; padding: 14px 0 0 20px; border-top: 1px solid #E9BCC0; font-size: 13px; line-height: 1.5; color: #46506C">
+<li style="margin-bottom: 4px"><a href="https://doi.org/10.1088/1748-9326/8/3/034015" style="color: #46506C">Cassidy et al. (2013), Environmental Research Letters</a></li>
+<li><a href="https://www.oecd.org/en/publications/oecd-fao-agricultural-outlook-2025-2034_601276cd-en.html" style="color: #46506C">OECD/FAO (2025), Agricultural Outlook 2025–2034</a></li>
+</ol>
+</div>
+</details>
+</div>
+</article>
+<article class="rise" style="background: #FFFCFB; border-radius: 32px; overflow: hidden; box-shadow: 0 1px 0 rgba(122,31,53,0.06)">
+<div style="height: 240px; overflow: hidden; background: #E9BCC0"><img class="pxi" src="images/theme-education.jpg" alt="" style="display: block; width: 100%; height: 120%; margin-top: -10%; object-fit: cover; object-position: 45% 62%"></div>
+<div style="padding: 28px 32px 12px">
+<div style="display: flex; align-items: flex-start; gap: 20px">
+<div aria-hidden="true" style="flex: none; width: 52px; height: 52px; border-radius: 50%; background: #E9BCC0; color: #7A1F35; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 600">3</div>
+<h3 style="margin: 6px 0 0; font-size: 25px; font-weight: 500; line-height: 1.2; color: #1C2A4A"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Theme 3: </span>Education &amp; Women</h3>
+</div>
+<details class="acc" style="margin-top: 18px; border-top: 1.5px solid #F4DCDD">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 58px; cursor: pointer; font-size: 15px; font-weight: 600; color: #7A1F35"><span><span class="lbl-closed">Read more</span><span class="lbl-open">Show less</span></span><span class="plus" aria-hidden="true" style="flex: none; width: 38px; height: 38px; border-radius: 50%; background: #7A1F35; display: inline-flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 20 20"><path d="M10 3 V17 M3 10 H17" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"></path></svg></span></summary>
+<div style="padding: 2px 0 12px; font-size: 16px; color: #1C2A4A">
+<p style="margin: 0 0 6px; font-size: 17px; font-style: italic; line-height: 1.4; color: #7A1F35">When you lift up women, you lift up humanity</p><p style="margin: 0 0 14px; font-size: 16px; line-height: 1.6">Every girl deserves to grow up safe: free from violence and exploitation of any kind, free to choose whom and when she marries, and free to stay in school for as long as possible. Yet millions of girls around the world are still married off as children or taken out of school far too early. Protecting their safety and their right to learn is where lasting change begins.</p><p style="margin: 0 0 14px; font-size: 16px; line-height: 1.6">Education changes lives, and its effects reach far beyond the individual. When girls and women get the chance to learn, they gain independence, earn more and make their own choices. They marry later, have healthier children and invest in their families and communities. Access to education and healthcare also gives women the freedom to decide if and when to have children, and how many. Families can then give each child more care, more opportunity and a better start.</p><p style="margin: 0 0 14px; font-size: 16px; line-height: 1.6">After two decades of philanthropy across health, poverty and development, Melinda French Gates came to a clear conclusion: empowering women is the investment with the greatest ripple effect on almost every other challenge.<sup><a href="https://search.worldcat.org/oclc/1044553839" aria-label="Source 1: French Gates, The Moment of Lift, 2019" style="display: inline-block; padding: 0 3px; font-size: 12px; font-weight: 600; color: #7A1F35; text-decoration: none">1</a></sup> Research by the World Bank supports this. Each extra year of schooling raises a woman’s future earnings more than a man’s,<sup><a href="https://openknowledge.worldbank.org/handle/10986/40595" aria-label="Source 2: World Bank, 2023" style="display: inline-block; padding: 0 3px; font-size: 12px; font-weight: 600; color: #7A1F35; text-decoration: none">2</a></sup> and if every girl completed twelve years of school, child marriage would fall by almost two thirds.<sup><a href="https://openknowledge.worldbank.org/handle/10986/29956" aria-label="Source 3: Wodon et al., 2018" style="display: inline-block; padding: 0 3px; font-size: 12px; font-weight: 600; color: #7A1F35; text-decoration: none">3</a></sup></p><p style="margin: 0 0 14px; font-size: 16px; line-height: 1.6">This matters more than ever in fast-growing economies, where the choices of each new generation will shape the future of our planet. That is why we see empowering women and girls as one of the most effective ways to create lasting change. We support organisations that keep girls safe and in school, and that give women access to education, healthcare, family planning, skills and opportunities, so they can shape their own future and that of the generations after them.</p><ol style="margin: 4px 0 6px; padding: 14px 0 0 20px; border-top: 1px solid #E9BCC0; font-size: 13px; line-height: 1.5; color: #46506C">
+<li style="margin-bottom: 4px"><a href="https://search.worldcat.org/oclc/1044553839" style="color: #46506C">French Gates (2019), The Moment of Lift</a></li>
+<li style="margin-bottom: 4px"><a href="https://openknowledge.worldbank.org/handle/10986/40595" style="color: #46506C">World Bank (2023), Achieving Gender Equality in Education</a></li>
+<li><a href="https://openknowledge.worldbank.org/handle/10986/29956" style="color: #46506C">Wodon et al. (2018), Missed Opportunities, World Bank</a></li>
+</ol>
+</div>
+</details>
+</div>
+</article>
 </div>
 </div>
 </section>
-
-<div class="wrap sec rise" style="max-width: 1312px; margin: 0 auto; padding: 0 48px 176px; box-sizing: border-box">
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px; border-top: 1.5px solid #D4A5A8; padding-top: 40px">
-<div><div style="font-size: clamp(44px, 4.4vw, 64px); font-weight: 500; line-height: 1; color: #7A1F35">3</div><p style="margin: 10px 0 0; font-size: 17px">themes, one shared mission</p></div>
-<div><div style="font-size: clamp(44px, 4.4vw, 64px); font-weight: 500; line-height: 1; color: #7A1F35">3</div><p style="margin: 10px 0 0; font-size: 17px">ways to give: invest, coach, donate</p></div>
-<div><div style="font-size: clamp(44px, 4.4vw, 64px); font-weight: 500; line-height: 1; color: #7A1F35">4×</div><p style="margin: 10px 0 0; font-size: 17px">a year we convene to share knowledge</p></div>
-<div><div style="font-size: clamp(44px, 4.4vw, 64px); font-weight: 500; line-height: 1; color: #7A1F35">2</div><p style="margin: 10px 0 0; font-size: 17px">family events: a New Year’s dinner and a summer event</p></div>
-</div>
-</div>
 
 <div class="sec" style="position: relative; padding: 0 16px 176px">
 <div style="position: relative; height: 560px; border-radius: 40px; overflow: hidden; background: #1C2A4A">
@@ -153,7 +169,7 @@
 <div class="rise" style="display: flex; flex-wrap: wrap; gap: 16px 56px; padding: 40px 0; border-top: 1.5px solid #D4A5A8">
 <div style="flex: 0 0 80px; font-size: 64px; font-weight: 500; line-height: 1; color: #7A1F35">2</div>
 <h3 style="flex: 1 1 280px; margin: 0; font-size: 30px; font-weight: 500; line-height: 1.15">Because it makes us happier.</h3>
-<p style="flex: 1 1 440px; margin: 0; font-size: 17px">More income does make people happier, but less so with every extra euro: once you have a lot, it takes a big step to still feel the difference. Giving works differently. Research across countries worldwide shows that people who give feel better. The effect is strongest when you can see what your gift actually achieves.¹ That’s why we focus on impact that can be seen and measured.</p>
+<p style="flex: 1 1 440px; margin: 0; font-size: 17px">More income does make people happier, but less so with every extra euro: once you have a lot, it takes a big step to still feel the difference. Giving works differently. Research across countries worldwide shows that people who give feel better. The effect is strongest when you can see what your gift actually achieves.<sup><a href="https://doi.org/10.1037/a0031578" aria-label="Source 1: Aknin et al., 2013" style="display: inline-block; padding: 0 3px; font-size: 12px; font-weight: 600; color: #7A1F35; text-decoration: none">1</a></sup> That’s why we focus on impact that can be seen and measured.</p>
 </div>
 <div class="rise" style="display: flex; flex-wrap: wrap; gap: 16px 56px; padding: 40px 0; border-top: 1.5px solid #D4A5A8; border-bottom: 1.5px solid #D4A5A8">
 <div style="flex: 0 0 80px; font-size: 64px; font-weight: 500; line-height: 1; color: #7A1F35">3</div>
@@ -161,16 +177,13 @@
 <p style="flex: 1 1 440px; margin: 0; font-size: 17px">We learn new things and become a compelling conversationalist with stories worth sharing. Fully step into your personal power. Express yourself on the content to your children, family and friends. Apply the principle of ‘Practice what you preach’ in person, with real, large-scale impact.</p>
 </div>
 </div>
-<p style="margin: 24px 0 0; max-width: 900px; font-size: 13px; color: #46506C">¹ Aknin, L.B. et al. (2013). Prosocial spending and well-being: cross-cultural evidence for a psychological universal. Journal of Personality and Social Psychology, 104(4), 635–652.</p>
+<p style="margin: 24px 0 0; max-width: 900px; font-size: 13px; color: #46506C"><sup>1</sup> <a href="https://doi.org/10.1037/a0031578" style="color: #46506C">Aknin et al. (2013), Prosocial spending and well-being, Journal of Personality and Social Psychology</a></p>
 </section>
 
 <section id="what" class="wrap sec" style="max-width: 1312px; margin: 0 auto; padding: 0 48px 176px; box-sizing: border-box">
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 56px 88px">
 <div class="rise" style="flex: 1 1 480px; min-width: 0">
-<p style="margin: 0 0 18px; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A1F35">What we do</p>
-<h2 style="margin: 0 0 26px; font-weight: 500; font-size: clamp(36px, 3.8vw, 54px); line-height: 1.06; letter-spacing: -0.01em">Smart money, visible impact.</h2>
-<p style="margin: 0 0 18px; font-size: 19px">A better world doesn’t start only with ourselves. Reusable coffee cups and local tomatoes are good, but we make the biggest difference by putting money to smart use: funding interventions that change systems.</p>
-<p style="margin: 0; font-size: 19px">In addition, we believe in visible impact nearby and supporting people and organisations we believe in. Therefore, our organisations roughly fall into two groups.</p>
+<p style="margin: 0 0 18px; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A1F35">What we do</p><h2 style="margin: 0 0 26px; font-weight: 500; font-size: clamp(36px, 3.8vw, 54px); line-height: 1.06; letter-spacing: -0.01em">Smart choices, visible impact.</h2><p style="margin: 0 0 14px; font-size: 18px">We achieve this mission by supporting organisations via:</p><div style="display: flex; flex-wrap: wrap; gap: 10px"><span style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; background: #7A1F35; color: #FFFFFF; font-size: 16px; font-weight: 600">Philanthropy &amp; venture philanthropy</span><span style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; background: #1C2A4A; color: #FFFFFF; font-size: 16px; font-weight: 600">Impact investing</span></div>
 </div>
 <div class="hide-s" style="position: relative; flex: 0 0 420px; padding: 0 0 28px 28px; box-sizing: border-box">
 <div class="pxb" aria-hidden="true" style="position: absolute; right: -36px; top: 56px; width: 340px; height: 440px; background: #F4DCDD; border-radius: 58% 42% 50% 50% / 45% 55% 45% 55%"></div>
@@ -178,38 +191,168 @@
 <div style="position: relative; width: 380px; height: 500px; border-radius: 190px 190px 32px 32px; overflow: hidden; background: #D4A5A8"><img class="pxi" src="images/layered-earth.jpg" alt="Aerial view of layered earth in pastel blue and rose" style="position: absolute; left: 0; top: -10%; width: 100%; height: 120%; object-fit: cover; object-position: 50% 45%"></div>
 </div>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 24px; margin-top: 64px">
-<div class="pad-s rise" style="padding: 40px 44px; background: #FFFFFF; border-radius: 32px">
-<p style="margin: 0 0 6px; font-size: 15px; font-style: italic; color: #7A1F35">Group 1</p>
-<h3 style="margin: 0 0 12px; font-size: 28px; font-weight: 500">Close to our hearts</h3>
+<div style="margin-top: 120px">
+<p style="margin: 0 0 14px; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A1F35">Three types of capital</p>
+<h3 style="margin: 0 0 20px; max-width: 820px; font-weight: 500; font-size: clamp(30px, 3vw, 42px); line-height: 1.12">Real change happens when different types of capital work together.</h3>
+<p style="margin: 0 0 40px; font-size: 18px; max-width: 760px">Every organisation has its own needs in order to make the biggest possible impact. No single form of giving can solve the world’s greatest challenges on its own.</p>
+<ol aria-label="The journey from idea to large-scale change" style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: minmax(0, 1fr) 40px minmax(0, 1fr) 40px minmax(0, 1fr); align-items: stretch"><li style="min-width: 0"><div class="rise" style="position: relative; padding: 32px 30px; background: #FFFFFF; color: #1C2A4A; border-radius: 32px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px">
+<span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 50%; background: #E9BCC0; color: #7A1F35; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 600">1</span>
+<span style="padding: 5px 12px; border-radius: 999px; background: #7A1F35; color: #FFFFFF; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase">Prove it works</span>
+</div>
+<h4 style="margin: 0 0 10px; font-size: 24px; font-weight: 500; line-height: 1.15">Traditional philanthropy</h4>
+<p style="margin: 0; font-size: 16px; line-height: 1.6">Funds what the market will never pay for: protecting nature, caring for those in need and proving that new ideas work.</p>
+</div></li><li aria-hidden="true" style="display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 20 20"><path d="M3 10 H16 M11 5 L16 10 L11 15" fill="none" stroke="#7A1F35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></li><li style="min-width: 0"><div class="rise" style="position: relative; padding: 32px 30px; background: #F4DCDD; color: #1C2A4A; border-radius: 32px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px">
+<span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 50%; background: #E9BCC0; color: #7A1F35; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 600">2</span>
+<span style="padding: 5px 12px; border-radius: 999px; background: #7A1F35; color: #FFFFFF; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase">Grow stronger</span>
+</div>
+<h4 style="margin: 0 0 10px; font-size: 24px; font-weight: 500; line-height: 1.15">Venture philanthropy</h4>
+<p style="margin: 0; font-size: 16px; line-height: 1.6">Helps the most promising organisations grow stronger, through long-term funding and hands-on support.</p>
+</div></li><li aria-hidden="true" style="display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 20 20"><path d="M3 10 H16 M11 5 L16 10 L11 15" fill="none" stroke="#7A1F35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></li><li style="min-width: 0"><div class="rise" style="position: relative; padding: 32px 30px; background: #1C2A4A; color: #FBEFEF; border-radius: 32px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px">
+<span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 50%; background: #E9BCC0; color: #7A1F35; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 600">3</span>
+<span style="padding: 5px 12px; border-radius: 999px; background: #E9BCC0; color: #7A1F35; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase">Scale up</span>
+</div>
+<h4 style="margin: 0 0 10px; font-size: 24px; font-weight: 500; line-height: 1.15">Impact investing</h4>
+<p style="margin: 0; font-size: 16px; line-height: 1.6">Once a solution is ready to scale, brings in the capital needed to reach millions of people, while generating a financial return.</p>
+</div></li></ol>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 64px; margin-top: 40px">
+<div style="flex: 1 1 420px; min-width: 0">
+<p style="margin: 0 0 16px; font-size: 18px">Each type of capital takes on a different level of risk at a different stage, and together they turn a good idea into lasting, large-scale change.</p>
+<p style="margin: 0; font-size: 18px">That is why The Doyennes brings all three together: so our members can use their wealth in the smartest way, at every stage of the journey. The Doyennes assess which type of funding an organisation needs most in order to make the biggest impact.</p>
+</div>
+<aside class="rise" style="flex: 1 1 340px; min-width: 0; align-self: flex-start; padding: 28px 30px; border: 1.5px solid #D4A5A8; border-radius: 28px">
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A1F35">In practice</p>
+<p style="margin: 0 0 12px; font-size: 17px">The <a href="https://www.worldwildlife.org/our-work/sustainability/plastics/lift-collaborative/" style="font-weight: 600; color: #7A1F35">Lift Collaborative</a>, convened by WWF, brings conservation expertise, philanthropic funding and private investment together to tackle plastic pollution in emerging economies.</p>
+</aside>
+</div>
+</div>
+<div style="margin-top: 120px">
+<p style="margin: 0 0 14px; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A1F35">More about the two types</p>
+<h3 style="margin: 0 0 40px; font-weight: 500; font-size: clamp(30px, 3vw, 42px); line-height: 1.12">Giving and investing, side by side.</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 24px; align-items: start">
+<div class="rise" style="padding: 44px 48px; background: #FFFFFF; border-radius: 36px">
+<p style="margin: 0 0 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A1F35">Type 1</p>
+<h3 style="margin: 0 0 28px; font-size: 32px; font-weight: 500; line-height: 1.1">Philanthropy</h3>
+<h4 style="margin: 0 0 4px; font-size: 21px; font-weight: 600; color: #7A1F35">1A · Philanthropy</h4>
+<p style="margin: 0 0 10px; font-size: 18px; font-style: italic; color: #46506C">Support where it’s needed now</p>
+<details class="acc" style="margin: 4px 0 0; border-top: 1.5px solid #F4DCDD">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; cursor: pointer; font-size: 15px; font-weight: 600; color: #7A1F35"><span><span class="lbl-closed">Read more</span><span class="lbl-open">Show less</span></span><span class="plus" aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #7A1F35; display: inline-flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 20 20"><path d="M10 3 V17 M3 10 H17" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"></path></svg></span></summary>
+<div style="padding: 0 0 8px">
+<p style="margin: 0 0 12px; font-size: 17px">We donate to causes we believe in, with no strings attached, so organisations can do work that the market will never pay for. Within traditional philanthropy, we also support proven effective charities, rated by independent evaluators.</p>
+<p style="margin: 0 0 12px; font-size: 14px; color: #46506C">Some ideas, to be decided together as a group:</p>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0 0 8px; background: #FBEFEF; border-radius: 22px"><div style="min-width: 0; padding: 20px 20px 14px;"><p style="margin: 0 0 10px; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A1F35">Nature &amp; Energy</p><ul style="margin: 0; padding: 0; list-style: none"><li style="margin: 0 0 6px; font-size: 16px; line-height: 1.35; color: #1C2A4A">WWF’s nature-based solutions</li><li style="margin: 0 0 6px; font-size: 16px; line-height: 1.35; color: #1C2A4A">Clean Air Task Force</li></ul></div><div style="min-width: 0; padding: 20px 20px 14px; border-left: 1px solid #E9BCC0;"><p style="margin: 0 0 10px; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A1F35">Food &amp; Health</p><ul style="margin: 0; padding: 0; list-style: none"><li style="margin: 0 0 6px; font-size: 16px; line-height: 1.35; color: #1C2A4A">The Humane League</li></ul></div><div style="min-width: 0; padding: 20px 20px 14px; border-left: 1px solid #E9BCC0;"><p style="margin: 0 0 10px; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A1F35">Education &amp; Women</p><ul style="margin: 0; padding: 0; list-style: none"><li style="margin: 0 0 6px; font-size: 16px; line-height: 1.35; color: #1C2A4A">Free a Girl</li><li style="margin: 0 0 6px; font-size: 16px; line-height: 1.35; color: #1C2A4A">Family Empowerment Media</li></ul></div></div>
+</div>
+</details>
+<div style="height: 18px"></div>
+<div style="padding-top: 28px; border-top: 1.5px solid #F4DCDD">
+<h4 style="margin: 0 0 4px; font-size: 21px; font-weight: 600; color: #7A1F35">1B · Venture philanthropy</h4>
+<p style="margin: 0 0 10px; font-size: 18px; font-style: italic; color: #46506C">Helping promising solutions grow</p>
+<details class="acc" style="margin: 4px 0 0; border-top: 1.5px solid #F4DCDD">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; cursor: pointer; font-size: 15px; font-weight: 600; color: #7A1F35"><span><span class="lbl-closed">Read more</span><span class="lbl-open">Show less</span></span><span class="plus" aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #7A1F35; display: inline-flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 20 20"><path d="M10 3 V17 M3 10 H17" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"></path></svg></span></summary>
+<div style="padding: 0 0 8px">
+<p style="margin: 0 0 14px; font-size: 17px">This is long-term funding and hands-on support for innovative organisations, so they become stronger and can scale. We fund and actively coach social organisations for several years, with social return as the goal. It combines the heart of philanthropy with the tools of business. It’s not about making money, but it is about making change.</p>
+<p style="margin: 0; font-size: 17px">In short: traditional philanthropy funds the work, while venture philanthropy invests in the organisation that does the work. Along the way, The Doyennes will discover which organisations are worth this type of investment and commitment.</p>
+</div>
+</details>
+</div>
+</div>
+<div class="rise" style="padding: 44px 48px; background: #1C2A4A; color: #FBEFEF; border-radius: 36px">
+<p style="margin: 0 0 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #E9BCC0">Type 2</p>
+<h3 style="margin: 0 0 6px; font-size: 32px; font-weight: 500; line-height: 1.1; color: #FFFFFF">Impact investing</h3>
+<p style="margin: 0 0 18px; font-size: 18px; font-style: italic; color: #E9BCC0">Capital for change at scale</p>
+<details class="acc" style="margin: 4px 0 0; border-top: 1.5px solid rgba(233,188,192,0.35)">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; cursor: pointer; font-size: 15px; font-weight: 600; color: #E9BCC0"><span><span class="lbl-closed">Read more</span><span class="lbl-open">Show less</span></span><span class="plus" aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #E9BCC0; display: inline-flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 20 20"><path d="M10 3 V17 M3 10 H17" fill="none" stroke="#1C2A4A" stroke-width="2.6" stroke-linecap="round"></path></svg></span></summary>
+<div style="padding: 0 0 8px">
+<p style="margin: 0 0 14px; font-size: 17px">We invest capital in companies, funds or projects with the deliberate intention of creating measurable social or environmental impact alongside a financial return.</p>
+<p style="margin: 0; font-size: 17px">We aim to invest directly in impact-driven businesses, not in funds of funds. With a fund of funds, you’re two layers removed from the companies. Direct investments carry the most risk, but they’re also the most meaningful for us, so that’s where we’re heading.</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+<div style="margin-top: 120px">
+<p style="margin: 0 0 14px; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A1F35">Who we support</p>
+<p style="margin: 0 0 16px; font-size: 19px; max-width: 860px">A better world doesn’t start only with ourselves. Reusable coffee cups and local tomatoes are good, but we make the biggest difference by putting money to smart use: funding interventions that change systems. In addition, we believe in visible impact nearby and supporting people and organisations we believe in.</p>
+<p style="margin: 0 0 32px; font-size: 19px; max-width: 860px">Therefore, the philanthropic organisations we support roughly fall into two groups:</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 24px">
+<div class="rise pad-s" style="padding: 36px 40px; background: #FFFFFF; border-radius: 32px">
+<p style="margin: 0 0 6px; font-size: 14px; font-style: italic; color: #7A1F35">Group 1</p>
+<h4 style="margin: 0 0 10px; font-size: 26px; font-weight: 500">Organisations close to our hearts</h4>
 <p style="margin: 0; font-size: 17px">Organisations we feel personally connected to, such as supporting children growing up in poverty, or the local food bank. <strong style="font-weight: 600">Causes can be put forward by all members.</strong></p>
 </div>
-<div class="pad-s rise" style="padding: 40px 44px; background: #FFFFFF; border-radius: 32px">
-<p style="margin: 0 0 6px; font-size: 15px; font-style: italic; color: #7A1F35">Group 2</p>
-<h3 style="margin: 0 0 12px; font-size: 28px; font-weight: 500">Proven effective</h3>
-<ul style="margin: 0; padding-left: 22px; font-size: 17px">
-<li>demonstrably work on the world’s most pressing problems;</li>
-<li>achieve the greatest impact per euro donated;</li>
-<li>have been rated highly effective, based on scientific research, by independent evaluators like GiveWell.</li>
-</ul>
+<div class="rise pad-s" style="padding: 36px 40px; background: #FFFFFF; border-radius: 32px">
+<p style="margin: 0 0 6px; font-size: 14px; font-style: italic; color: #7A1F35">Group 2</p>
+<h4 style="margin: 0 0 10px; font-size: 26px; font-weight: 500">Proven effective organisations</h4>
+<ul style="margin: 0; padding-left: 20px; font-size: 17px"><li>Demonstrably work on the world’s most pressing problems;</li><li>Achieve the greatest impact per euro donated;</li><li>Have been rated highly effective, based on scientific research, by independent evaluators like GiveWell.</li></ul>
 </div>
 </div>
-<p style="margin: 72px 0 28px; max-width: 820px; font-size: 21px; line-height: 1.5">Every organisation has its own needs in order to make the biggest possible impact. The Doyennes assess what an organisation needs most:</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
-<div class="rise" style="padding: 34px 32px; border: 1.5px solid #D4A5A8; border-radius: 32px">
-<div style="width: 48px; height: 48px; margin-bottom: 18px; border-radius: 50%; background: #7A1F35; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 600">1</div>
-<h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 500; color: #7A1F35">Impact investing</h3>
-<p style="margin: 0; font-size: 16px">You invest capital in companies, funds or projects with the deliberate intention of creating measurable social or environmental impact alongside a financial return. Investors choose where they sit between “impact first” (accepting lower returns for greater impact) and “finance first” (market-rate returns), and they actively track and report the impact achieved.</p>
 </div>
-<div class="rise" style="padding: 34px 32px; border: 1.5px solid #D4A5A8; border-radius: 32px">
-<div style="width: 48px; height: 48px; margin-bottom: 18px; border-radius: 50%; background: #7A1F35; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 600">2</div>
-<h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 500; color: #7A1F35">Venture philanthropy</h3>
-<p style="margin: 0; font-size: 16px">You fund and actively coach social organisations for several years so they grow stronger and can scale, with social return as the goal. It combines the heart of philanthropy with the tools of business. It’s not about making money, but it is about making change.</p>
+</section>
+
+<section id="together" aria-labelledby="together-h" class="sec" style="position: relative; padding: 0 16px 176px">
+<div class="tilt" aria-hidden="true" style="position: absolute; left: 16px; right: 16px; top: 0; bottom: 176px; background: #F4DCDD; border-radius: 48px"></div>
+<div class="wrap" style="position: relative; max-width: 1312px; margin: 0 auto; padding: 112px 32px 120px; box-sizing: border-box">
+<div style="margin-bottom: 48px">
+<p style="margin: 0 0 18px; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A1F35">Why The Doyennes</p>
+<h2 id="together-h" style="margin: 0; max-width: 900px; font-weight: 500; font-size: clamp(36px, 3.8vw, 54px); line-height: 1.06; letter-spacing: -0.01em">Why together, when you could do it alone?</h2>
 </div>
-<div class="rise" style="padding: 34px 32px; border: 1.5px solid #D4A5A8; border-radius: 32px">
-<div style="width: 48px; height: 48px; margin-bottom: 18px; border-radius: 50%; background: #7A1F35; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 600">3</div>
-<h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 500; color: #7A1F35">Traditional philanthropy</h3>
-<p style="margin: 0; font-size: 16px">You donate to causes you believe in, with no strings attached, so organisations can do work that the market will never pay for.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; align-items: start">
+<article class="rise" style="background: #FFFCFB; border-radius: 32px; overflow: hidden; box-shadow: 0 1px 0 rgba(122,31,53,0.06)">
+<div aria-hidden="true" style="height: 150px; background: #E9BCC0; display: flex; align-items: center; justify-content: center"><svg width="64" height="64" viewBox="0 0 48 48"><path d="M8 40 L40 8 M22 8 H40 V26" fill="none" stroke="#7A1F35" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="40" cy="8" r="0" fill="none"></circle></svg></div>
+<div style="padding: 28px 32px 12px">
+<div style="display: flex; align-items: flex-start; gap: 20px">
+<div aria-hidden="true" style="flex: none; width: 52px; height: 52px; border-radius: 50%; background: #E9BCC0; color: #7A1F35; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 600">1</div>
+<div style="min-width: 0">
+<h3 style="margin: 6px 0 8px; font-size: 25px; font-weight: 500; line-height: 1.2; color: #1C2A4A">Straight to the source</h3>
+<p style="margin: 0; font-size: 16px; font-style: italic; line-height: 1.45; color: #46506C">We fund organisations directly, without intermediaries.</p>
+</div>
+</div>
+<details class="acc" style="margin-top: 18px; border-top: 1.5px solid #F4DCDD">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 58px; cursor: pointer; font-size: 15px; font-weight: 600; color: #7A1F35"><span><span class="lbl-closed">Read more</span><span class="lbl-open">Show less</span></span><span class="plus" aria-hidden="true" style="flex: none; width: 38px; height: 38px; border-radius: 50%; background: #7A1F35; display: inline-flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 20 20"><path d="M10 3 V17 M3 10 H17" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"></path></svg></span></summary>
+<div style="padding: 2px 0 12px">
+<p style="margin: 0 0 6px; font-size: 16px; line-height: 1.6; color: #1C2A4A">Together we commit larger sums, so we can invest in impact companies and support social organisations directly, without intermediaries such as funds. That makes us more closely involved: we bring the knowledge and expertise we have built up over the years. The result is more influence and more impact, and with investments a bigger share of the returns when things go well.</p>
+</div>
+</details>
+</div>
+</article>
+<article class="rise" style="background: #FFFCFB; border-radius: 32px; overflow: hidden; box-shadow: 0 1px 0 rgba(122,31,53,0.06)">
+<div aria-hidden="true" style="height: 150px; background: #E9BCC0; display: flex; align-items: center; justify-content: center"><svg width="64" height="64" viewBox="0 0 48 48"><circle cx="18" cy="24" r="12" fill="none" stroke="#7A1F35" stroke-width="2.4"></circle><circle cx="30" cy="24" r="12" fill="none" stroke="#7A1F35" stroke-width="2.4"></circle></svg></div>
+<div style="padding: 28px 32px 12px">
+<div style="display: flex; align-items: flex-start; gap: 20px">
+<div aria-hidden="true" style="flex: none; width: 52px; height: 52px; border-radius: 50%; background: #E9BCC0; color: #7A1F35; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 600">2</div>
+<div style="min-width: 0">
+<h3 style="margin: 6px 0 8px; font-size: 25px; font-weight: 500; line-height: 1.2; color: #1C2A4A">Shared giving, your own investments</h3>
+<p style="margin: 0; font-size: 16px; font-style: italic; line-height: 1.45; color: #46506C">We give together; you invest on your own terms.</p>
+</div>
+</div>
+<details class="acc" style="margin-top: 18px; border-top: 1.5px solid #F4DCDD">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 58px; cursor: pointer; font-size: 15px; font-weight: 600; color: #7A1F35"><span><span class="lbl-closed">Read more</span><span class="lbl-open">Show less</span></span><span class="plus" aria-hidden="true" style="flex: none; width: 38px; height: 38px; border-radius: 50%; background: #7A1F35; display: inline-flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 20 20"><path d="M10 3 V17 M3 10 H17" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"></path></svg></span></summary>
+<div style="padding: 2px 0 12px">
+<p style="margin: 0 0 6px; font-size: 16px; line-height: 1.6; color: #1C2A4A">In philanthropy we decide together and pool our contributions, so each gift has the greatest possible impact. In impact investing you decide deal by deal whether you take part, while learning from the choices and experiences of the other members. That makes you a sharper sparring partner for the entrepreneurs and organisations you support.</p>
+</div>
+</details>
+</div>
+</article>
+<article class="rise" style="background: #FFFCFB; border-radius: 32px; overflow: hidden; box-shadow: 0 1px 0 rgba(122,31,53,0.06)">
+<div aria-hidden="true" style="height: 150px; background: #E9BCC0; display: flex; align-items: center; justify-content: center"><svg width="64" height="64" viewBox="0 0 48 48"><circle cx="24" cy="10" r="5" fill="none" stroke="#7A1F35" stroke-width="2.4"></circle><circle cx="9" cy="36" r="5" fill="none" stroke="#7A1F35" stroke-width="2.4"></circle><circle cx="39" cy="36" r="5" fill="none" stroke="#7A1F35" stroke-width="2.4"></circle><path d="M21 14.5 L12 31.5 M27 14.5 L36 31.5 M14 36 H34" fill="none" stroke="#7A1F35" stroke-width="2.4" stroke-linecap="round"></path></svg></div>
+<div style="padding: 28px 32px 12px">
+<div style="display: flex; align-items: flex-start; gap: 20px">
+<div aria-hidden="true" style="flex: none; width: 52px; height: 52px; border-radius: 50%; background: #E9BCC0; color: #7A1F35; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 600">3</div>
+<div style="min-width: 0">
+<h3 style="margin: 6px 0 8px; font-size: 25px; font-weight: 500; line-height: 1.2; color: #1C2A4A">A network that opens doors</h3>
+<p style="margin: 0; font-size: 16px; font-style: italic; line-height: 1.45; color: #46506C">Access to causes and companies that rarely reach individuals.</p>
+</div>
+</div>
+<details class="acc" style="margin-top: 18px; border-top: 1.5px solid #F4DCDD">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 58px; cursor: pointer; font-size: 15px; font-weight: 600; color: #7A1F35"><span><span class="lbl-closed">Read more</span><span class="lbl-open">Show less</span></span><span class="plus" aria-hidden="true" style="flex: none; width: 38px; height: 38px; border-radius: 50%; background: #7A1F35; display: inline-flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 20 20"><path d="M10 3 V17 M3 10 H17" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"></path></svg></span></summary>
+<div style="padding: 2px 0 12px">
+<p style="margin: 0 0 6px; font-size: 16px; line-height: 1.6; color: #1C2A4A">Our combined network brings us impact companies and philanthropic causes that rarely reach individual donors or investors, and our connections help those organisations grow faster. Doing this alongside like-minded women who share your drive to make a difference makes it more enjoyable, more rewarding and more impactful.</p>
+</div>
+</details>
+</div>
+</article>
 </div>
 </div>
 </section>
@@ -218,39 +361,68 @@
 <div class="tilt" aria-hidden="true" style="position: absolute; left: 16px; right: 16px; top: 0; bottom: 176px; background: #1C2A4A; border-radius: 48px"></div>
 <div class="wrap" style="position: relative; max-width: 1312px; margin: 0 auto; padding: 120px 32px 128px; box-sizing: border-box; color: #FBEFEF">
 <p style="margin: 0 0 18px; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #E9BCC0">How it works</p>
-<h2 style="margin: 0 0 56px; font-weight: 500; font-size: clamp(36px, 3.8vw, 54px); line-height: 1.06; letter-spacing: -0.01em; color: #FFFFFF">How The Doyennes work</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px">
-<div class="rise" style="padding: 36px 34px; background: #FBEFEF; color: #1C2A4A; border-radius: 32px">
+<h2 style="margin: 0 0 28px; font-weight: 500; font-size: clamp(36px, 3.8vw, 54px); line-height: 1.06; letter-spacing: -0.01em; color: #FFFFFF">From vision to impact, together.</h2>
+<div style=" max-width: 860px; margin: 0 0 56px; color: #FBEFEF">
+<p style="margin: 0 0 12px; font-size: 18px">We need to combine all our knowledge and experience in order to make the biggest impact, so we decide together on:</p>
+<ul style="margin: 0; padding-left: 22px; font-size: 18px">
+<li style="margin-bottom: 10px"><strong style="font-weight: 600; color: #FFFFFF">The problems we want to solve:</strong> challenges that matter to us and that are truly solvable.</li>
+<li style="margin-bottom: 10px"><strong style="font-weight: 600; color: #FFFFFF">The organisations best placed to solve them:</strong> those with proven, effective solutions.</li>
+<li style="margin-bottom: 10px"><strong style="font-weight: 600; color: #FFFFFF">What we can offer:</strong> weighing what each organisation needs to succeed, in money, network and time, against what we as The Doyennes can and want to give.</li>
+</ul>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; align-items: start">
+<div class="rise" style="padding: 36px 34px 22px; background: #FBEFEF; color: #1C2A4A; border-radius: 32px">
 <p style="margin: 0 0 12px; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A1F35">Step 1</p>
-<h3 style="margin: 0 0 14px; font-size: 28px; font-weight: 500; line-height: 1.1">Develop (more) vision</h3>
-<p style="margin: 0 0 14px; font-size: 17px">We will guide you to explore which values matter to you and your family most. We help you discover your own vision on the legacy you would like to leave behind. The first year, you will get a clear vision on what is needed in the world and what fuels your drive to make the world a better place. What excites you, and what truly lights you up?</p>
+<h3 style="margin: 0 0 14px; font-size: 28px; font-weight: 500; line-height: 1.1">Develop vision</h3>
+<p style="margin: 0; font-size: 18px">We will guide you to explore which values matter to you and your family most.</p>
+<details class="dd faq" style="margin-top: 18px; border-top: 1.5px solid #E9BCC0">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 60px; cursor: pointer; font-size: 16px; font-weight: 600; color: #7A1F35"><span><span class="lbl-closed">Read more</span><span class="lbl-open">Show less</span></span><span class="plus" aria-hidden="true" style="flex: none; width: 40px; height: 40px; border-radius: 50%; background: #7A1F35; display: inline-flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 20 20"><path d="M10 3 V17 M3 10 H17" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"></path></svg></span></summary>
+<div style="padding: 0 0 8px">
+<p style="margin: 0 0 14px; font-size: 17px">We help you discover your own vision on the legacy you would like to leave behind. The first year, you will get a clear vision on what is needed in the world and what fuels your drive to make the world a better place. What excites you, and what truly lights you up?</p>
 <p style="margin: 0; font-size: 17px">We will guide you with masterclasses on impact philanthropy, a session on personal values, and deep dives in charitable projects you like.</p>
 </div>
-<div class="rise" style="padding: 36px 34px; background: #FBEFEF; color: #1C2A4A; border-radius: 32px">
+</details>
+</div>
+<div class="rise" style="padding: 36px 34px 22px; background: #FBEFEF; color: #1C2A4A; border-radius: 32px">
 <p style="margin: 0 0 12px; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A1F35">Step 2</p>
 <h3 style="margin: 0 0 14px; font-size: 28px; font-weight: 500; line-height: 1.1">Decide how to donate</h3>
-<p style="margin: 0; font-size: 17px">There are many aspects to making impact. We combine all our knowledge and experience in order to make the biggest impact. We decide together on:</p>
-<ul style="margin: 10px 0 0; padding-left: 22px; font-size: 17px">
-<li style="margin-bottom: 6px">The problems we would like to solve</li>
-<li style="margin-bottom: 6px">The organisations that can contribute to this in a good and effective way</li>
-<li style="margin-bottom: 6px">What the organisations need in order to do this (impact investing, venture philanthropy, donations)</li>
-<li style="margin-bottom: 6px">What this will ask from The Doyennes in terms of e.g. network, money, time</li>
-</ul>
-<p style="margin: 14px 0 0; font-size: 17px">Each year, we decide as a group by a voting system which organisations to support.</p>
+<p style="margin: 0; font-size: 18px">Gifts go through our ANBI-registered foundation; impact investments are your own choice, deal by deal.</p>
+<details class="dd faq" style="margin-top: 18px; border-top: 1.5px solid #E9BCC0">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 60px; cursor: pointer; font-size: 16px; font-weight: 600; color: #7A1F35"><span><span class="lbl-closed">Read more</span><span class="lbl-open">Show less</span></span><span class="plus" aria-hidden="true" style="flex: none; width: 40px; height: 40px; border-radius: 50%; background: #7A1F35; display: inline-flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 20 20"><path d="M10 3 V17 M3 10 H17" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"></path></svg></span></summary>
+<div style="padding: 0 0 8px">
+<p style="margin: 0 0 14px; font-size: 17px"><strong style="font-weight: 600">How philanthropy works at The Doyennes:</strong> Our philanthropic giving runs through The Doyennes Foundation, a registered Dutch charity with ANBI status, so donations are tax-deductible. This is governed by a board of three: a chair, a secretary and a treasurer.</p>
+<p style="margin: 0 0 14px; font-size: 17px"><strong style="font-weight: 600">How impact investing works at The Doyennes:</strong> The Doyennes actively seeks out promising impact investments and presents these unique opportunities to our members. Each member decides deal by deal whether she would like to take part in an investment round, and for what amount. There is no obligation to invest: you choose the opportunities that match your values and ambitions. All practical matters, from due diligence to the legal and financial arrangements, are handled by the expert team of Waves Capital Partners.</p>
+<p style="margin: 0 0 14px; font-size: 17px"><strong style="font-weight: 600">How we choose, every year:</strong> Once a year, we take a fresh look at which organisations to support, guided by what the world needs and where our contribution can make the biggest difference. Each year, we decide as a group by a proven voting system which organisations to support. At the end of each year, we evaluate what our donations achieved and use that to choose the causes for the year ahead.</p>
 </div>
-<div class="rise" style="padding: 36px 34px; background: #FBEFEF; color: #1C2A4A; border-radius: 32px">
+</details>
+</div>
+<div class="rise" style="padding: 36px 34px 22px; background: #FBEFEF; color: #1C2A4A; border-radius: 32px">
 <p style="margin: 0 0 12px; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A1F35">Step 3</p>
 <h3 style="margin: 0 0 14px; font-size: 28px; font-weight: 500; line-height: 1.1">Get togethers</h3>
-<p style="margin: 0; font-size: 17px">Beyond a seat in this unique network, we offer a year-round programme of depth and influence:</p>
-<ul style="margin: 10px 0 0; padding-left: 22px; font-size: 17px">
+<p style="margin: 0; font-size: 18px">Beyond a seat in this unique network, we offer a year-round programme of depth and influence.</p>
+<details class="dd faq" style="margin-top: 18px; border-top: 1.5px solid #E9BCC0">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 60px; cursor: pointer; font-size: 16px; font-weight: 600; color: #7A1F35"><span><span class="lbl-closed">Read more</span><span class="lbl-open">Show less</span></span><span class="plus" aria-hidden="true" style="flex: none; width: 40px; height: 40px; border-radius: 50%; background: #7A1F35; display: inline-flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 20 20"><path d="M10 3 V17 M3 10 H17" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"></path></svg></span></summary>
+<div style="padding: 0 0 8px">
+<ul style="margin: 0; padding-left: 22px; font-size: 17px">
 <li style="margin-bottom: 8px"><strong style="font-weight: 600">Knowledge:</strong> the latest trends and impact measurement of charitable projects. We convene four times a year to exchange knowledge and maximise our collective impact.</li>
 <li style="margin-bottom: 8px"><strong style="font-weight: 600">Influence:</strong> a direct vote in selecting new members of The Doyennes and new philanthropic projects.</li>
 <li><strong style="font-weight: 600">Connection:</strong> twice a year, a family event: a New Year’s dinner with partner and an inspiring family summer event.</li>
 </ul>
 </div>
+</details>
+</div>
 </div>
 </div>
 </section>
+
+<div class="wrap sec rise" style="max-width: 1312px; margin: 0 auto; padding: 0 48px 176px; box-sizing: border-box">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px; border-top: 1.5px solid #D4A5A8; padding-top: 40px">
+<div><div style="font-size: clamp(44px, 4.4vw, 64px); font-weight: 500; line-height: 1; color: #7A1F35">3</div><p style="margin: 10px 0 0; font-size: 17px">Themes, one shared mission.</p></div>
+<div><div style="font-size: clamp(44px, 4.4vw, 64px); font-weight: 500; line-height: 1; color: #7A1F35">3</div><p style="margin: 10px 0 0; font-size: 17px">Ways to give: invest, coach, donate.</p></div>
+<div><div style="font-size: clamp(44px, 4.4vw, 64px); font-weight: 500; line-height: 1; color: #7A1F35">4×</div><p style="margin: 10px 0 0; font-size: 17px">A year we convene to share knowledge.</p></div>
+<div><div style="font-size: clamp(44px, 4.4vw, 64px); font-weight: 500; line-height: 1; color: #7A1F35">2</div><p style="margin: 10px 0 0; font-size: 17px">Family events: a New Year’s dinner and a summer event.</p></div>
+</div>
+</div>
 
 <div class="sec" style="padding: 0 16px 176px">
 <div style="position: relative; height: 520px; border-radius: 40px; overflow: hidden; background: #1C2A4A">
@@ -258,52 +430,22 @@
 </div>
 </div>
 
-<section id="benefits" class="wrap sec" style="max-width: 1312px; margin: 0 auto; padding: 0 48px 176px; box-sizing: border-box">
-<div style="display: flex; flex-wrap: wrap; gap: 32px 88px">
-<div style="flex: 1 1 300px">
-<p style="margin: 0 0 18px; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A1F35">Good to know</p>
-<h2 style="margin: 0; font-weight: 500; font-size: clamp(36px, 3.8vw, 54px); line-height: 1.06; letter-spacing: -0.01em">Tax and governance</h2>
-</div>
-<div style="flex: 2 1 560px; min-width: 0">
-<details class="faq rise" style="border-top: 1.5px solid #D4A5A8; ">
-<summary style="display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 96px; padding: 20px 0; cursor: pointer; font-size: clamp(22px, 2.2vw, 30px); font-weight: 500; line-height: 1.2; color: #1C2A4A"><span>How do gifts and investments work for tax? <span style="font-size: 0.62em; font-weight: 400; color: #46506C">(Dutch situation)</span></span><span class="plus" aria-hidden="true" style="flex: none; width: 52px; height: 52px; border-radius: 50%; background: #7A1F35; display: inline-flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M10 3 V17 M3 10 H17" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"></path></svg></span></summary>
-<div style="max-width: 860px; padding: 0 0 40px">
-<p style="margin: 0 0 14px; font-size: 19px; font-weight: 500">A gift is gone for good, an investment stays yours. That’s why only philanthropy qualifies for the gift deduction (giftenaftrek).</p>
-<ul style="margin: 0; padding-left: 22px; font-size: 17px">
-<li style="margin-bottom: 10px"><strong style="font-weight: 600">Traditional and venture philanthropy (gifts):</strong> donations to an ANBI (a registered public benefit organisation) are deductible from your income in box 1. For a one-off gift, only the part above 1% of your aggregate income is deductible, up to a maximum of 10% of that income. Periodic gifts have no threshold, only a cap of €1.5 million per year (2026). The tax saving in 2026 is at most 37.56% of your gift. With venture philanthropy, it is partially deductible.</li>
-<li><strong style="font-weight: 600">Impact investing:</strong> for tax purposes this is an ordinary investment. You get no deduction, and the assets are taxed in box 3, or in box 2 if you invest through a holding company (BV).</li>
-</ul>
-<p style="margin: 14px 0 10px; font-size: 17px">In short, the government gives philanthropy a tax incentive, and from 2028 impact investing gets none. We are not tax advisers, so have your specific situation checked by one.</p>
-<a href="https://www.belastingdienst.nl/wps/wcm/connect/nl/aftrek-en-kortingen/content/gift-aftrekken" style="display: inline-block; padding: 6px 0; font-size: 15px; font-weight: 600; color: #7A1F35">Belastingdienst: gift aftrekken</a>
-</div>
-</details>
-<details class="faq rise" style="border-top: 1.5px solid #D4A5A8; border-bottom: 1.5px solid #D4A5A8; ">
-<summary style="display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 96px; padding: 20px 0; cursor: pointer; font-size: clamp(22px, 2.2vw, 30px); font-weight: 500; line-height: 1.2; color: #1C2A4A"><span>Who decides where the money goes?</span><span class="plus" aria-hidden="true" style="flex: none; width: 52px; height: 52px; border-radius: 50%; background: #7A1F35; display: inline-flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M10 3 V17 M3 10 H17" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"></path></svg></span></summary>
-<div style="max-width: 860px; padding: 0 0 40px">
-<p style="margin: 0 0 14px; font-size: 17px">Once a year, we take a fresh look at which organisations to support, guided by what the world needs and where our contribution can make the biggest difference. The board decides annually which causes receive that money. At the end of each year, we evaluate what our donations achieved and use that to choose the causes for the year ahead.</p>
-<p style="margin: 0; font-size: 17px">Our foundation is governed by a board of at least three people: a chair, a secretary and a treasurer.</p>
-</div>
-</details>
-</div>
-</div>
-</section>
-
 <section id="founder" class="wrap sec" style="max-width: 1312px; margin: 0 auto; padding: 0 48px 176px; box-sizing: border-box">
 <div style="display: flex; flex-wrap: wrap; gap: 56px 88px; align-items: flex-start">
 <div style="position: relative; flex: 0 1 440px; min-width: 0; padding: 0 0 28px 28px; box-sizing: border-box">
 <div class="pxb" aria-hidden="true" style="position: absolute; right: -24px; top: 64px; width: 340px; height: 460px; background: #E9BCC0; border-radius: 58% 42% 50% 50% / 45% 55% 45% 55%"></div>
 <div class="pxb2" aria-hidden="true" style="position: absolute; left: 0; bottom: 0; width: 116px; height: 116px; background: #F4DCDD; border-radius: 50% 50% 40% 60% / 60% 40% 60% 40%"></div>
-<div style="position: relative; width: 100%; max-width: 400px; height: 530px; border-radius: 200px 200px 32px 32px; overflow: hidden; background: #46506C"><img class="pxi" src="images/hanna-portrait.jpg" alt="Hanna Lange-Sluijsmans, founder of The Doyennes" style="position: absolute; left: 0; top: -10%; width: 100%; height: 120%; object-fit: cover; object-position: 50% 20%"></div>
+<div style="position: relative; width: 100%; max-width: 400px; height: 530px; border-radius: 200px 200px 32px 32px; overflow: hidden; background: #46506C"><img class="pxi" src="images/hanna-portrait.jpg" alt="Hanna Sluijsmans - Lange, founder of The Doyennes" style="position: absolute; left: 0; top: -10%; width: 100%; height: 120%; object-fit: cover; object-position: 50% 20%"></div>
 </div>
 <div class="rise" style="flex: 1 1 460px; min-width: 0">
 <p style="margin: 0 0 18px; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A1F35">About the founder</p>
-<h2 style="margin: 0 0 6px; font-weight: 500; font-size: clamp(36px, 3.8vw, 54px); line-height: 1.06; letter-spacing: -0.01em">Hanna Lange-Sluijsmans</h2>
+<h2 style="margin: 0 0 6px; font-weight: 500; font-size: clamp(36px, 3.8vw, 54px); line-height: 1.06; letter-spacing: -0.01em">Hanna Sluijsmans - Lange</h2>
 <p style="margin: 0 0 28px; font-size: 16px; color: #46506C">Founder, mother of two</p>
-<p style="margin: 0 0 16px; font-size: 18px">I’m Hanna Lange-Sluijsmans, born in 1983 in the Netherlands. As a mother of two, and aware of the privileged position I am in, I felt the urge to start The Doyennes. I want to do everything in my power to protect our planet for our children, and for the generations that follow. Let me explain why.</p>
+<p style="margin: 0 0 16px; font-size: 18px">I’m Hanna Sluijsmans - Lange, born in 1983 in the Netherlands. As a mother of two, and aware of the privileged position I am in, I felt the urge to start The Doyennes. I want to do everything in my power to protect our planet for our children, and for the generations that follow. Let me explain why.</p>
 <details class="faq" style="margin-top: 24px; border-top: 1.5px solid #D4A5A8; border-bottom: 1.5px solid #D4A5A8">
 <summary style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; cursor: pointer; font-size: 19px; font-weight: 600; color: #7A1F35"><span>Read Hanna’s full story</span><span class="plus" aria-hidden="true" style="flex: none; width: 44px; height: 44px; border-radius: 50%; background: #7A1F35; display: inline-flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 20 20"><path d="M10 3 V17 M3 10 H17" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"></path></svg></span></summary>
 <div style="padding: 4px 0 28px">
-<p style="margin: 0 0 16px; font-size: 18px">I grew up in a family that was part of a meditation movement, and I went to a school with a strong focus on emotional development, creativity and nature. After completing my MSc in Psychology at the University of Twente, my work in academic international relations took me around the world. There, I saw the uplifting power of education. I firmly believe that educating women lifts up not only the women themselves, but society as a whole. Over decades of hands-on experience, the Gates Foundation has found this to be the case. <span style="padding: 1px 8px; border-radius: 6px; background: #F4DCDD; font-size: 14px; font-weight: 600; color: #7A1F35">[SOURCE TO ADD]</span></p>
+<p style="margin: 0 0 16px; font-size: 18px">I grew up in a family that was part of a meditation movement, and I went to a school with a strong focus on emotional development, creativity and nature. I’ve had a great childhood in Alkmaar, Bergen and Enschede. After completing my MSc in Psychology at the University of Twente, my work in academic international relations took me around the world. There, I saw the uplifting power of education. I firmly believe that educating women lifts up not only the women themselves, but society as a whole. Melinda French Gates reached the same conclusion after years of hands-on work with the Gates Foundation, as she describes in her book <a href="https://search.worldcat.org/oclc/1044553839" style="color: #7A1F35; font-style: italic">The Moment of Lift</a> (2019).</p>
 <p style="margin: 0 0 16px; font-size: 18px">While traveling, I also saw a great deal of pollution and inequality. This moved me to shift my career toward sustainability, working for governmental and political organizations. For years, this work felt deeply fulfilling. It was also challenging, as policies and funding often changed with the political tide.</p>
 <p style="margin: 0 0 16px; font-size: 18px">Along the way, I came to understand how money can drive and accelerate change. My husband, Dennis, is a self-made entrepreneur in fintech. Through him I got to know the financial world and saw the immense power of money in shaping our future. I believe that by guiding a growing flow of capital toward future-proof companies and non-profit organizations, we can steer the future in a truly effective way.</p>
 <p style="margin: 0; font-size: 18px">My professional experience and my life as a mother have made it part of my DNA to feel responsible for the wellbeing of future generations, animals and our planet. That is why I want to dedicate the best years of my life to this work, and make them count.</p>
@@ -325,11 +467,12 @@
 </div>
 <div style="position: relative; overflow: hidden; margin-top: 32px">
 <div class="trk" data-slider="quote" aria-live="off" style="display: flex; transform: translateX(0%)">
-<div role="group" aria-roledescription="slide" aria-label="1 of 5" aria-hidden="false" style="flex: 0 0 100%; min-height: 280px; display: flex; align-items: center; justify-content: center; padding: 0 64px; box-sizing: border-box"><p style="margin: 0; max-width: 960px; text-align: center; font-style: italic; font-size: clamp(30px, 3.6vw, 52px); line-height: 1.18; color: #FFFFFF">Wealth with vision makes the difference. Those who sow with vision, harvest with meaning.</p></div>
-<div role="group" aria-roledescription="slide" aria-label="2 of 5" aria-hidden="true" style="flex: 0 0 100%; min-height: 280px; display: flex; align-items: center; justify-content: center; padding: 0 64px; box-sizing: border-box"><p style="margin: 0; max-width: 960px; text-align: center; font-style: italic; font-size: clamp(30px, 3.6vw, 52px); line-height: 1.18; color: #FFFFFF">Great wealth requires a great moral compass.</p></div>
-<div role="group" aria-roledescription="slide" aria-label="3 of 5" aria-hidden="true" style="flex: 0 0 100%; min-height: 280px; display: flex; align-items: center; justify-content: center; padding: 0 64px; box-sizing: border-box"><p style="margin: 0; max-width: 960px; text-align: center; font-style: italic; font-size: clamp(30px, 3.6vw, 52px); line-height: 1.18; color: #FFFFFF">Those with privilege must lead with integrity.</p></div>
-<div role="group" aria-roledescription="slide" aria-label="4 of 5" aria-hidden="true" style="flex: 0 0 100%; min-height: 280px; display: flex; align-items: center; justify-content: center; padding: 0 64px; box-sizing: border-box"><p style="margin: 0; max-width: 960px; text-align: center; font-style: italic; font-size: clamp(30px, 3.6vw, 52px); line-height: 1.18; color: #FFFFFF">Wealth may fade, but legacy endures.</p></div>
-<div role="group" aria-roledescription="slide" aria-label="5 of 5" aria-hidden="true" style="flex: 0 0 100%; min-height: 280px; display: flex; align-items: center; justify-content: center; padding: 0 64px; box-sizing: border-box"><p style="margin: 0; max-width: 960px; text-align: center; font-style: italic; font-size: clamp(30px, 3.6vw, 52px); line-height: 1.18; color: #FFFFFF">When you lift up women, you lift up humanity.</p></div>
+<div role="group" aria-roledescription="slide" aria-label="1 of 6" aria-hidden="false" style="flex: 0 0 100%; min-height: 280px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 64px; box-sizing: border-box"><p style="margin: 0; max-width: 960px; text-align: center; font-style: italic; font-size: clamp(30px, 3.6vw, 52px); line-height: 1.18; color: #FFFFFF">Wealth with vision makes the difference.</p></div>
+<div role="group" aria-roledescription="slide" aria-label="2 of 6" aria-hidden="true" style="flex: 0 0 100%; min-height: 280px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 64px; box-sizing: border-box"><p style="margin: 0; max-width: 960px; text-align: center; font-style: italic; font-size: clamp(30px, 3.6vw, 52px); line-height: 1.18; color: #FFFFFF">Great wealth requires a great moral compass.</p></div>
+<div role="group" aria-roledescription="slide" aria-label="3 of 6" aria-hidden="true" style="flex: 0 0 100%; min-height: 280px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 64px; box-sizing: border-box"><p style="margin: 0; max-width: 960px; text-align: center; font-style: italic; font-size: clamp(30px, 3.6vw, 52px); line-height: 1.18; color: #FFFFFF">Those with privilege must lead with integrity.</p></div>
+<div role="group" aria-roledescription="slide" aria-label="4 of 6" aria-hidden="true" style="flex: 0 0 100%; min-height: 280px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 64px; box-sizing: border-box"><p style="margin: 0; max-width: 960px; text-align: center; font-style: italic; font-size: clamp(30px, 3.6vw, 52px); line-height: 1.18; color: #FFFFFF">Wealth may fade, but legacy endures.</p></div>
+<div role="group" aria-roledescription="slide" aria-label="5 of 6" aria-hidden="true" style="flex: 0 0 100%; min-height: 280px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 64px; box-sizing: border-box"><p style="margin: 0; max-width: 960px; text-align: center; font-style: italic; font-size: clamp(30px, 3.6vw, 52px); line-height: 1.18; color: #FFFFFF">When you lift up women, you lift up humanity.</p><p style="margin: 24px 0 0; text-align: center; font-size: 17px; font-weight: 600; letter-spacing: 0.04em; color: #E9BCC0">— Melinda French Gates</p></div>
+<div role="group" aria-roledescription="slide" aria-label="6 of 6" aria-hidden="true" style="flex: 0 0 100%; min-height: 280px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 64px; box-sizing: border-box"><p style="margin: 0; max-width: 960px; text-align: center; font-style: italic; font-size: clamp(30px, 3.6vw, 52px); line-height: 1.18; color: #FFFFFF">Celebrating today, consciously shaping tomorrow.</p></div>
 </div>
 </div>
 <div style="position: relative; display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 32px; padding: 0 24px">
@@ -340,6 +483,7 @@
 <button type="button" data-dot="quote" aria-label="Show quote 3" aria-current="false" style="width: 40px; height: 44px; padding: 0; border: 0; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><span style="display: block; height: 8px; border-radius: 999px; width: 10px; background: rgba(233,188,192,0.6); transition: width .4s ease"></span></button>
 <button type="button" data-dot="quote" aria-label="Show quote 4" aria-current="false" style="width: 40px; height: 44px; padding: 0; border: 0; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><span style="display: block; height: 8px; border-radius: 999px; width: 10px; background: rgba(233,188,192,0.6); transition: width .4s ease"></span></button>
 <button type="button" data-dot="quote" aria-label="Show quote 5" aria-current="false" style="width: 40px; height: 44px; padding: 0; border: 0; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><span style="display: block; height: 8px; border-radius: 999px; width: 10px; background: rgba(233,188,192,0.6); transition: width .4s ease"></span></button>
+<button type="button" data-dot="quote" aria-label="Show quote 6" aria-current="false" style="width: 40px; height: 44px; padding: 0; border: 0; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><span style="display: block; height: 8px; border-radius: 999px; width: 10px; background: rgba(233,188,192,0.6); transition: width .4s ease"></span></button>
 </div>
 <button type="button" data-toggle="quote" aria-label="Pause quotes" style="width: 48px; height: 48px; border-radius: 50%; border: 2px solid #E9BCC0; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer">
 <svg class="ic-pause" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="3.4" height="12" rx="1" fill="#FFFFFF"></rect><rect x="9.6" y="2" width="3.4" height="12" rx="1" fill="#FFFFFF"></rect></svg><svg class="ic-play" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style="display: none"><path d="M4 2 L14 8 L4 14 Z" fill="#FFFFFF"></path></svg>
@@ -354,8 +498,7 @@
 <div style="flex: 1 1 360px; min-width: 0">
 <p style="margin: 0 0 18px; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #E9BCC0">New members</p>
 <h2 style="margin: 0 0 24px; font-weight: 500; font-size: clamp(40px, 4.4vw, 64px); line-height: 1.04; letter-spacing: -0.01em; color: #FFFFFF">Become one of us.</h2>
-<p style="margin: 0 0 18px; font-size: 19px; color: #FBEFEF">If you are interested in joining The Doyennes, send us an email and we will schedule a meeting to find out whether there is a match.</p>
-<p style="margin: 0; font-size: 17px; color: #FBEFEF">For more information, email <a href="mailto:hanna@thedoyennes.com" style="display: inline-block; padding: 4px 0; font-weight: 600; color: #FFFFFF">hanna@thedoyennes.com</a></p>
+<p style="margin: 0; font-size: 19px; color: #FBEFEF">If you are interested in joining The Doyennes, please fill in the form and we will reach out to schedule a meeting.</p>
 </div>
 <form id="join-form" novalidate style="flex: 1 1 420px; min-width: 0; padding: 40px; background: #FFFFFF; border-radius: 28px; box-sizing: border-box; color: #1C2A4A">
 <div style="margin-bottom: 18px"><label for="b-name" style="display: block; margin-bottom: 6px; font-size: 15px; font-weight: 600">Name</label><input id="b-name" name="name" type="text" required autocomplete="name" style="width: 100%; min-height: 52px; padding: 0 16px; border: 1.5px solid #46506C; border-radius: 14px; font-family: inherit; font-size: 17px; color: #1C2A4A; box-sizing: border-box"></div>
@@ -379,7 +522,7 @@
 <svg width="52" height="52" viewBox="-8 -10 118 114" role="img" aria-label="The Doyennes"><path d="M44.0 46 Q13.9 49.3 -2.0 55.6 Q-3.2 63.8 3.6 68.5 Q18.2 56.4 45.3 46 Z" fill="#7A1F35"></path><path d="M45.3 46 Q18.2 56.4 3.6 68.5 Q5.3 76.9 13.5 79.5 Q25.2 62.4 46.7 46 Z" fill="#E9BCC0"></path><path d="M46.7 46 Q25.2 62.4 13.5 79.5 Q17.8 87.2 26.7 87.3 Q34.2 66.7 48.0 46 Z" fill="#7A1F35"></path><path d="M48.0 46 Q34.2 66.7 26.7 87.3 Q33.2 93.7 42.0 91.5 Q44.6 69.0 49.3 46 Z" fill="#E9BCC0"></path><path d="M49.3 46 Q44.6 69.0 42.0 91.5 Q50.6 95.9 59.3 91.5 Q56.2 69.0 50.7 46 Z" fill="#7A1F35"></path><path d="M50.7 46 Q56.2 69.0 59.3 91.5 Q69.1 93.7 77.0 87.3 Q68.1 66.7 52.0 46 Z" fill="#E9BCC0"></path><path d="M52.0 46 Q68.1 66.7 77.0 87.3 Q86.7 87.3 92.3 79.5 Q78.5 62.4 53.3 46 Z" fill="#7A1F35"></path><path d="M53.3 46 Q78.5 62.4 92.3 79.5 Q101.0 77.2 103.7 68.5 Q86.4 56.4 54.7 46 Z" fill="#E9BCC0"></path><path d="M54.7 46 Q86.4 56.4 103.7 68.5 Q110.9 64.0 110.3 55.6 Q91.3 49.3 56.0 46 Z" fill="#7A1F35"></path><g transform="translate(50 46) scale(1.12) translate(-50 -46)"><path d="M43 32 C38 35 41 42 44 46.5 L56 46.5 C59 42 62 35 57 32 Z" fill="#1C2A4A"></path><rect x="48.4" y="26" width="3.2" height="8" fill="#1C2A4A"></rect><ellipse cx="50" cy="19" rx="5" ry="6.6" fill="#1C2A4A"></ellipse><circle cx="50" cy="9" r="4.4" fill="#1C2A4A"></circle></g></svg>
 <span style="font-size: 21px; font-weight: 500; line-height: 1; white-space: nowrap; color: #1C2A4A">The Doyennes</span>
 </a>
-<p style="margin: 20px 0 0; max-width: 340px; font-style: italic; font-size: 22px; line-height: 1.3; color: #7A1F35">Wealth may fade, but legacy endures.</p>
+<p style="margin: 20px 0 0; max-width: 340px; font-style: italic; font-size: 22px; line-height: 1.3; color: #7A1F35">Celebrating today, shaping tomorrow.</p>
 </div>
 <nav aria-label="Footer" style="flex: 0 1 220px">
 <p style="margin: 0 0 12px; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A1F35">Discover</p>

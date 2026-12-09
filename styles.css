@@ -14,6 +14,12 @@ details.dd[open] .chev{transform:rotate(180deg)}
 .ql:hover .qa{transform:translateX(6px)}
 .qa{transition:transform .25s ease}
 .faq summary{list-style:none}
+.acc summary{list-style:none}
+.acc .plus{transition:transform .3s ease}
+.acc[open] .plus{transform:rotate(45deg)}
+.acc .lbl-open{display:none}
+.acc[open] .lbl-open{display:inline}
+.acc[open] .lbl-closed{display:none}
 .faq .plus{transition:transform .3s ease}
 .faq[open] .plus{transform:rotate(45deg)}
 @keyframes pxi{from{transform:translateY(-9%)}to{transform:translateY(9%)}}
@@ -30,7 +36,7 @@ details.dd[open] .chev{transform:rotate(180deg)}
 }
 @media (prefers-reduced-motion: reduce){
 html{scroll-behavior:auto}
-.trk,.qa,.chev,.faq .plus{transition:none !important}
+.trk,.qa,.chev,.faq .plus,.acc .plus{transition:none !important}
 .pxi,.pxb,.pxb2,.rise,.tilt{animation:none !important}
 }
 @media (max-width: 760px){
@@ -40,32 +46,25 @@ html{scroll-behavior:auto}
 .sec{padding-bottom:112px !important}
 .pad-s{padding:32px 24px !important}
 .hero{height:640px !important;border-radius:28px !important}
-.hero-copy{padding:0 24px 120px !important;align-items:flex-end !important}
-.ql-card{margin-top:-64px !important}
+.hero-copy{align-items:flex-end !important}
+.hero-inner{padding:0 24px 104px !important}
 .hide-s{display:none !important}
 }
 
 /* static-site additions */
-.skip{position:absolute;left:-9999px}
-.skip:focus{left:16px;top:16px;z-index:100;padding:12px 20px;background:#FFFFFF;border-radius:999px}
+@media (max-width: 1180px){
+.nav{display:none !important}
+}
 @media (max-width: 760px){
 header .wrap{gap:12px !important}
 header .wrap > a:first-child svg{width:44px;height:44px}
 header .wrap > a:first-child span{font-size:19px !important}
 header .wrap > a:last-child{min-height:44px !important;padding:0 16px !important;font-size:15px !important}
+.hero-copy h1{font-size:40px !important}
+.hero-copy p{font-size:17px !important;margin-bottom:22px !important}
+.hero [data-prev],.hero [data-next]{display:none !important}
+.hero > div:last-child .hero-inner{padding:0 22px !important}
 }
 @media (max-width: 420px){
 header .wrap > a:first-child span{display:none}
-}
-
-@media (max-width: 1180px){
-.nav{display:none !important}
-}
-@media (max-width: 760px){
-.hero-copy{padding-bottom:104px !important}
-.hero-copy h1{font-size:40px !important}
-.hero-copy p{font-size:17px !important;margin-bottom:22px !important}
-.hero-copy a[href="#founder"]{display:none !important}
-.hero [data-prev],.hero [data-next]{display:none !important}
-.ql-card{margin-top:-36px !important}
 }
